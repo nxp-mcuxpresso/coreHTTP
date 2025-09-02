@@ -2,13 +2,13 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2025-06-17T09:29:30Z",
+    "created": "2025-09-01T13:04:47Z",
     "creators": [
       "Organization: NXP"
     ],
     "licenseListVersion": "3.20"
   },
-  "name": "corehttp-v25.06.00",
+  "name": "corehttp-v25.09.00",
   "dataLicense": "CC0-1.0",
   "hasExtractedLicensingInfos": [
     {
@@ -22,12 +22,12 @@
       "name": "Alternative Commercial License Available"
     }
   ],
-  "documentNamespace": "https://nxp.com/spdx/d53b8c3d-ff2f-4927-8a89-11c2e687f3c1",
+  "documentNamespace": "https://nxp.com/spdx/3879b153-c74b-4e7f-b796-42eab742eff6",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-d53b8c3d-ff2f-4927-8a89-11c2e687f3c1",
+      "SPDXID": "SPDXRef-package-3879b153-c74b-4e7f-b796-42eab742eff6",
       "name": "corehttp",
-      "versionInfo": "v25.06.00",
+      "versionInfo": "v25.09.00",
       "licenseConcluded": "(MIT)",
       "licenseDeclared": "(MIT)",
       "downloadLocation": "https://github.com/nxp-mcuxpresso/corehttp",
@@ -37,13 +37,13 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-a8691db4-5791-4aea-a720-000b99eccfc2",
-      "name": "FreeRTOS core",
+      "SPDXID": "SPDXRef-package-1e8f92a1-3281-4341-96e1-8d466b6384c0",
+      "name": "FreeRTOS/coreHTTP",
       "versionInfo": "V3.0.0",
       "licenseConcluded": "MIT",
       "licenseDeclared": "(LicenseRef-088c9eed-4b1f-4dc9-9fda-3fa186b6c865 AND LicenseRef-8fb456cc-8c55-4120-8676-8e3baa90c415)",
       "downloadLocation": "NOASSERTION",
-      "originator": "Organization: FreeRTOS core",
+      "originator": "Organization: FreeRTOS/coreHTTP",
       "supplier": "NOASSERTION",
       "externalRefs": [],
       "filesAnalyzed": false
@@ -53,12 +53,12 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-d53b8c3d-ff2f-4927-8a89-11c2e687f3c1"
+      "relatedSpdxElement": "SPDXRef-package-3879b153-c74b-4e7f-b796-42eab742eff6"
     },
     {
-      "spdxElementId": "SPDXRef-package-d53b8c3d-ff2f-4927-8a89-11c2e687f3c1",
+      "spdxElementId": "SPDXRef-package-3879b153-c74b-4e7f-b796-42eab742eff6",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-a8691db4-5791-4aea-a720-000b99eccfc2"
+      "relatedSpdxElement": "SPDXRef-package-1e8f92a1-3281-4341-96e1-8d466b6384c0"
     }
   ]
 }
