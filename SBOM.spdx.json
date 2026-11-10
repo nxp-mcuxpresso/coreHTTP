@@ -2,20 +2,20 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-04-16T08:25:18Z",
+    "created": "2026-11-10T02:43:42Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.26"
+    "licenseListVersion": "3.28"
   },
-  "name": "corehttp-v26.06.00",
+  "name": "corehttp-v26.12.00",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/94bbec44-5892-41ab-be55-89ac902a271f",
+  "documentNamespace": "https://nxp.com/spdx/bc1a5210-05a2-4583-9a61-096fc0ffc9d6",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-94bbec44-5892-41ab-be55-89ac902a271f",
+      "SPDXID": "SPDXRef-package-bc1a5210-05a2-4583-9a61-096fc0ffc9d6",
       "name": "corehttp",
-      "versionInfo": "v26.06.00",
+      "versionInfo": "v26.12.00",
       "licenseConcluded": "(BSD-3-Clause)",
       "licenseDeclared": "(BSD-3-Clause)",
       "downloadLocation": "https://github.com/nxp-mcuxpresso/corehttp",
@@ -29,7 +29,7 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-94bbec44-5892-41ab-be55-89ac902a271f"
+      "relatedSpdxElement": "SPDXRef-package-bc1a5210-05a2-4583-9a61-096fc0ffc9d6"
     }
   ]
 }
